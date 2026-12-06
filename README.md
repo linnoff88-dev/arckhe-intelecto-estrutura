@@ -7,4 +7,4 @@ Vídeo explicativo com avatar e voz do Nei (Explicavideos v2): qualquer um const
 - Assistir: https://linnoff88-dev.github.io/arckhe-intelecto-estrutura/videos/
 - Projeto: https://linnoff88-dev.github.io/arckhe-intelecto-estrutura/intelecto/
 
-Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-intelecto-estrutura).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-intelecto-estrutura/).
